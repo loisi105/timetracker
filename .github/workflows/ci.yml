@@ -22,7 +22,7 @@ jobs:
     name: Logic tests & Clippy
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install SQLite development headers
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libsqlite3-dev pkg-config
