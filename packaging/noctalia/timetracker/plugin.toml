@@ -1,0 +1,55 @@
+id = "local/timetracker"
+name = "TimeTracker"
+version = "0.1.0"
+plugin_api = 43
+author = "local"
+license = "MIT"
+dependencies = []
+tags = ["productivity", "time-tracking"]
+icon = "clock"
+description = "Local-only TimeTracker bar widget, quick-control panel, and Control Center toggle."
+
+[[service]]
+id = "bridge"
+entry = "bridge.luau"
+
+[[widget]]
+id = "bar"
+entry = "widget.luau"
+
+  [[widget.setting]]
+  key = "show_glyph"
+  type = "bool"
+  label_key = "settings.show_glyph.label"
+  description_key = "settings.show_glyph.description"
+  default = true
+
+  [[widget.setting]]
+  key = "show_break_label"
+  type = "bool"
+  label_key = "settings.show_break_label.label"
+  description_key = "settings.show_break_label.description"
+  default = true
+
+  [[widget.setting]]
+  key = "left_click_action"
+  type = "select"
+  options = [
+    { value = "panel", label_key = "settings.left_click_action.options.panel" },
+    { value = "toggle", label_key = "settings.left_click_action.options.toggle" },
+  ]
+  label_key = "settings.left_click_action.label"
+  description_key = "settings.left_click_action.description"
+  default = "panel"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 380
+height = 490
+placement = "floating"
+position = "top_right"
+
+[[shortcut]]
+id = "toggle"
+entry = "shortcut.luau"

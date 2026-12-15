@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=TimeTracker
+GenericName=Time Tracker
+Comment=Local time tracking dashboard
+Exec=@BIN_DIR@/timetracker-gui
+TryExec=@BIN_DIR@/timetracker-gui
+Icon=preferences-system-time
+Terminal=false
+Categories=Office;Utility;
+StartupWMClass=dev.timetracker.app

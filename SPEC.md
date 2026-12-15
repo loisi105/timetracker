@@ -10,9 +10,9 @@ A local-only Linux desktop time tracker designed for Arch Linux + Hyprland, buil
 - **Auto-start on every login**: `timetrackerd` runs as a `systemd --user` service and starts a `work` segment automatically on every login, including weekends.
 - **Easy pausing & resuming**:
   - One-click toggle via **Waybar** or the desktop app, plus Hyprland keybinds via CLI (`tt toggle`, `tt pause lunch`, `tt resume`).
-  - Supports preset break labels (`Lunch`, `Break`, `Errand`, `Interruption`) and custom free-text labels.
+  - Supports preset break labels (`Lunch`, `Break`) and custom free-text labels.
 - **Granular action tracking**:
-  - Every work block and every break/interruption is stored as a discrete, timestamped segment (`start_ts`, `end_ts`, `kind`, `label`, `source`) — never collapsed into a single daily break duration.
+  - Every work block and every break is stored as a discrete, timestamped segment (`start_ts`, `end_ts`, `kind`, `label`, `source`) — never collapsed into a single daily break duration.
   - All segments can be edited, split, merged, or inserted retroactively (e.g., if you forgot to pause).
 - **Automatic stop on shutdown & crash recovery**:
   - **Primary (clean shutdown/logout)**: Subscribe to `systemd-logind` D-Bus `PrepareForShutdown` and handle `SIGTERM`/`SIGINT` to immediately record a clean stop event.
@@ -110,7 +110,7 @@ CREATE TABLE segments (
     start_ts      INTEGER NOT NULL,
     end_ts        INTEGER,                       -- NULL only while segment is currently active
     kind          TEXT NOT NULL CHECK (kind IN ('work', 'break')),
-    label         TEXT,                          -- e.g. 'Lunch', 'Interruption'
+    label         TEXT,                          -- e.g. 'Lunch', 'Break'
     source        TEXT NOT NULL,                 -- 'auto_login' | 'manual' | 'away_prompt' | 'shutdown' | 'heartbeat_recovery'
     needs_review  INTEGER NOT NULL DEFAULT 0,    -- 1 if auto-recovered after crash
     created_at    INTEGER NOT NULL,

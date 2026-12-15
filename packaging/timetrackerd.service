@@ -1,0 +1,16 @@
+[Unit]
+Description=TimeTracker local time-tracking daemon
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/timetrackerd
+Restart=on-failure
+RestartSec=2
+KillSignal=SIGTERM
+TimeoutStopSec=5
+Environment=RUST_LOG=timetrackerd=info
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,20 @@
+{
+  "settings": {
+    "show_glyph": {
+      "label": "Show icon",
+      "description": "Display the TimeTracker status icon next to today's worked duration."
+    },
+    "show_break_label": {
+      "label": "Show break label",
+      "description": "Append the current break reason (e.g. Lunch) in the bar while paused."
+    },
+    "left_click_action": {
+      "label": "Left-click action",
+      "description": "Choose whether clicking the bar widget opens the quick-control panel or immediately toggles pause/resume.",
+      "options": {
+        "panel": "Open quick-control panel",
+        "toggle": "Toggle pause / resume"
+      }
+    }
+  }
+}

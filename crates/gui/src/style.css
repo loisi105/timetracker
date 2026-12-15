@@ -1,0 +1,210 @@
+/* Minimal shadcn-inspired GTK4 / libadwaita theme */
+
+.tt-page {
+  padding: 14px 16px 22px 16px;
+}
+
+.tt-kpi-flow > flowboxchild {
+  padding: 0;
+  background: transparent;
+}
+
+.tt-card {
+  background-color: alpha(@view_bg_color, 0.92);
+  border: 1px solid alpha(@window_fg_color, 0.12);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.tt-hero-card {
+  background-color: alpha(@view_bg_color, 0.96);
+  border: 1px solid alpha(@window_fg_color, 0.15);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.tt-kpi-card {
+  background-color: alpha(@view_bg_color, 0.92);
+  border: 1px solid alpha(@window_fg_color, 0.11);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.tt-kpi-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  opacity: 0.62;
+}
+
+.tt-kpi-value {
+  font-size: 19px;
+  font-weight: 700;
+  font-feature-settings: "tnum" 1;
+}
+
+.tt-kpi-sub {
+  font-size: 11.5px;
+  opacity: 0.65;
+  font-feature-settings: "tnum" 1;
+}
+
+.tt-timer {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-feature-settings: "tnum" 1;
+}
+
+.tt-mono {
+  font-feature-settings: "tnum" 1;
+}
+
+.tt-section-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.tt-muted {
+  opacity: 0.65;
+  font-size: 12px;
+}
+
+.tt-pos {
+  color: #16a34a;
+  font-weight: 600;
+  font-feature-settings: "tnum" 1;
+}
+
+.tt-neg {
+  color: #dc2626;
+  font-weight: 600;
+  font-feature-settings: "tnum" 1;
+}
+
+.tt-pill {
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background-color: alpha(@window_fg_color, 0.09);
+}
+
+.tt-pill-working {
+  background-color: rgba(16, 185, 129, 0.18);
+  color: #10b981;
+}
+
+.tt-pill-paused {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #f59e0b;
+}
+
+.tt-pill-stopped {
+  background-color: alpha(@window_fg_color, 0.10);
+  opacity: 0.8;
+}
+
+.tt-pill-away {
+  background-color: rgba(99, 102, 241, 0.18);
+  color: #818cf8;
+}
+
+.tt-pill-sick {
+  background-color: rgba(239, 68, 68, 0.16);
+  color: #ef4444;
+}
+
+.tt-pill-vacation {
+  background-color: rgba(59, 130, 246, 0.16);
+  color: #3b82f6;
+}
+
+.tt-pill-holiday {
+  background-color: rgba(168, 85, 247, 0.16);
+  color: #a855f7;
+}
+
+.tt-pill-office {
+  background-color: rgba(14, 165, 233, 0.15);
+  color: #0ea5e9;
+}
+
+.tt-pill-home {
+  background-color: rgba(20, 184, 166, 0.15);
+  color: #14b8a6;
+}
+
+.tt-banner-warn {
+  background-color: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.38);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.tt-row-item {
+  padding: 9px 11px;
+  border-radius: 8px;
+  border: 1px solid alpha(@window_fg_color, 0.08);
+  background-color: alpha(@window_fg_color, 0.02);
+}
+
+.tt-row-item:hover {
+  background-color: alpha(@window_fg_color, 0.05);
+}
+
+.tt-row-weekend {
+  opacity: 0.68;
+}
+
+.tt-row-today {
+  border-color: alpha(@accent_bg_color, 0.55);
+  background-color: alpha(@accent_bg_color, 0.06);
+}
+
+.tt-choice-card {
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid alpha(@window_fg_color, 0.14);
+  background-color: alpha(@window_fg_color, 0.02);
+}
+
+.tt-chip {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  min-height: 26px;
+}
+
+.tt-icon-btn {
+  padding: 4px 6px;
+  min-width: 28px;
+  min-height: 28px;
+}
+
+.tt-nav-btn {
+  padding: 4px 7px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 12.5px;
+}
+
+.tt-nav-btn-active {
+  background-color: alpha(@accent_bg_color, 0.16);
+  color: @accent_color;
+  font-weight: 600;
+}
+
+.tt-cal-cell {
+  padding: 4px 2px;
+  border-radius: 8px;
+  border: 1px solid alpha(@window_fg_color, 0.07);
+  min-width: 0;
+}
+
+.tt-cal-sub {
+  font-size: 10px;
+  padding: 1px 4px;
+  border-radius: 6px;
+}

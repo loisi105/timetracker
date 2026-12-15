@@ -1,0 +1,17 @@
+[package]
+name = "timetracker-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "tt"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+clap.workspace = true
+clap_complete.workspace = true
+serde_json.workspace = true
+timetracker-core.workspace = true
+tokio.workspace = true

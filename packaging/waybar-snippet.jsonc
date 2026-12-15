@@ -1,0 +1,15 @@
+// Add "custom/timetracker" to your Waybar modules list, then add this block:
+"custom/timetracker": {
+  "exec": "tt waybar --watch",
+  "return-type": "json",
+  "on-click": "tt toggle",
+  "on-click-right": "tt gui",
+  "on-click-middle": "tt pause Lunch"
+}
+
+/* Optional Waybar CSS styling (~/.config/waybar/style.css):
+#custom-timetracker.working { color: #10b981; }
+#custom-timetracker.paused  { color: #f59e0b; }
+#custom-timetracker.stopped { color: #71717a; }
+#custom-timetracker.attention { color: #ef4444; font-weight: bold; }
+*/

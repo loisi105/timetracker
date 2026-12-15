@@ -1,0 +1,14 @@
+# Add to ~/.config/noctalia/config.toml
+
+# 1. Add the TimeTracker bar widget to your bar (start, center, or end):
+# [bar.default]
+# end = [ "local/timetracker:bar", "tray", "volume", "notifications" ]
+
+# 2. Wire Noctalia's lock screen & session actions directly into TimeTracker hooks:
+#    (Uses ~/.local/bin/tt via sh so it works even if ~/.local/bin is not in systemd PATH)
+[hooks]
+session_locked   = [ "$HOME/.local/bin/tt away-start --trigger lock" ]
+session_unlocked = [ "$HOME/.local/bin/tt away-end" ]
+logging_out      = [ "$HOME/.local/bin/tt stop" ]
+shutting_down    = [ "$HOME/.local/bin/tt stop" ]
+rebooting        = [ "$HOME/.local/bin/tt stop" ]
